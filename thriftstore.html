@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ThriftTreasure | Global Thrift Guide</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
+    header { background: #2c3e50; padding: 1rem 2rem; color: white; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    nav a { color: white; margin: 0 1rem; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 2rem; max-width: 1000px; margin: auto; }
+    .hero { background: url('https://images.unsplash.com/photo-1555529669-e69f9f4a62f6') center/cover no-repeat; height: 350px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+    .hero h1 { font-size: 3rem; background: rgba(0,0,0,0.5); padding: 1rem; border-radius: 10px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .gallery img { width: 100%; border-radius: 10px; height: 200px; object-fit: cover; }
+    iframe { width: 100%; height: 400px; border: none; border-radius: 10px; margin-top: 1rem; }
+    ul li { margin-bottom: 0.5rem; }
+    footer { text-align: center; padding: 1rem; background: #2c3e50; color: white; margin-top: 2rem; }
+    form input, form textarea { width: 100%; padding: 0.8rem; margin: 0.5rem 0; border-radius: 5px; border: 1px solid #ccc; }
+    form button { background: #2c3e50; color: white; padding: 0.7rem 2rem; border: none; border-radius: 5px; cursor: pointer; }
+    form button:hover { background: #1b2838; }
+    .shop-list li { margin-bottom: 1rem; }
+    #tipList li { margin-bottom: 0.5rem; }
+    h3 { margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2>ThriftTreasure</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#locations">Locations</a>
+      <a href="#tips">Tips</a>
+      <a href="#setup-shop">Open a Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <h1>Find Style on a Budget</h1>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section>
+    <h2>Featured Thrift Finds</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1602810310591-ccdd6bd6c266" alt="Denim Jacket">
+      <img src="https://images.unsplash.com/photo-1542062703-8b8b5d89e6b0" alt="Floral Dress">
+      <img src="https://images.unsplash.com/photo-1620121692029-d088224ddcdb" alt="Retro Shoes">
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section id="videos">
+    <h2>Thrifting Tips & Hauls</h2>
+    <p>Watch our favorite thrift hauls and how to get the most out of your shopping trips:</p>
+    <iframe src="https://www.youtube.com/embed/cLJ1JCEZrt0" title="Thrift Shopping Tips"></iframe>
+  </section>
+
+  <!-- LOCATIONS SECTION -->
+  <section id="locations">
+    <h2>Where to Thrift Around the World</h2>
+    <p>Explore secondhand stores, charity shops, and markets in different regions:</p>
+
+    <h3>🇺🇸 United States</h3>
+    <ul>
+      <li><strong>Goodwill</strong> – Nationwide chain with great variety</li>
+      <li><strong>Buffalo Exchange</strong> – Trendy thrift fashion in major cities</li>
+      <li><strong>Crossroads Trading</strong> – Designer secondhand</li>
+    </ul>
+
+    <h3>🇬🇧 United Kingdom</h3>
+    <ul>
+      <li><strong>Oxfam</strong> – Charity shop with great finds</li>
+      <li><strong>TRAID</strong> – London-based sustainable fashion</li>
+      <li><strong>British Heart Foundation</strong> – Affordable and well-kept items</li>
+    </ul>
+
+    <h3>🇨🇦 Canada</h3>
+    <ul>
+      <li><strong>Value Village</strong> – Huge thrift locations across Canada</li>
+      <li><strong>Talize</strong> – Clean, trendy secondhand fashion</li>
+    </ul>
+
+    <h3>🇦🇺 Australia</h3>
+    <ul>
+      <li><strong>Salvos Stores</strong> – Salvation Army's major chain</li>
+      <li><strong>Vinnies</strong> – Quality secondhand across Australia</li>
+      <li><strong>Red Cross Shops</strong> – Ethical fashion options</li>
+    </ul>
+
+    <h3>🇪🇺 Europe</h3>
+    <ul>
+      <li><strong>HUMANA</strong> – Shops in Germany, Spain, Italy</li>
+      <li><strong>Kilo Shops</strong> – Vintage sold by weight in France and the Netherlands</li>
+      <li><strong>Emmaüs</strong> – Social initiative thrift stores in France</li>
+    </ul>
+
+    <h3>🌏 Asia</h3>
+    <ul>
+      <li><strong>Seoul, South Korea</strong> – Check out Hongdae and Euljiro</li>
+      <li><strong>Don Don Donki (Japan)</strong> – Budget fashion with new and secondhand options</li>
+      <li><strong>Carousell</strong> – Online resale platform in Singapore, Philippines, Malaysia</li>
+    </ul>
+
+    <h3>🌍 Africa</h3>
+    <ul>
+      <li><strong>Gikomba Market (Nairobi)</strong> – Massive secondhand clothing market</li>
+      <li><strong>Lagos Markets (Nigeria)</strong> – Local thrift stalls in urban areas</li>
+      <li><strong>Online sellers (South Africa)</strong> – Try Instagram or Facebook Marketplace</li>
+    </ul>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section id="tips">
+    <h2>Thrift Tips & Advice</h2>
+    <p>Have a tip for finding the best deals or hidden gems? Share it below!</p>
+
+    <form id="tipForm">
+      <textarea id="tipInput" rows="3" placeholder="e.g., Always check behind the racks for hidden gems!" required></textarea>
+      <button type="submit">Add Tip</button>
+    </form>
+
+    <div id="tipsContainer" style="margin-top: 1.5rem;">
+      <h3>Community Tips:</h3>
+      <ul id="tipList" style="list-style: disc; padding-left: 1.5rem;"></ul>
+    </div>
+  </section>
+
+  <!-- SET UP SHOP SECTION -->
+  <section id="setup-shop">
+    <h2>Open Your Thrift Shop</h2>
+    <p>Want to sell your thrift finds? List your store below and join our global community.</p>
+
+    <form action="#" method="POST">
+      <input type="text" placeholder="Shop Name" required>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="url" placeholder="Shop Website or Instagram (optional)">
+      <textarea rows="4" placeholder="What do you sell? (e.g. Retro jackets, vintage tees...)" required></textarea>
+      <button type="submit">Submit Shop</button>
+    </form>
+
+    <div style="margin-top: 2rem;">
+      <h3>Community Shops:</h3>
+      <ul class="shop-list">
+        <li><strong>UrbanVintage:</strong> 90s streetwear & retro denim (USA)</li>
+        <li><strong>ThreadRevive:</strong> Reworked vintage in London (UK)</li>
+        <li><strong>EcoChic Finds:</strong> Upcycled styles from Sydney (Australia)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="POST">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 ThriftTreasure | Find us @ThriftTreasure</p>
+  </footer>
+
+  <!-- TIPS SCRIPT -->
+  <script>
+    const tipForm = document.getElementById('tipForm');
+    const tipInput = document.getElementById('tipInput');
+    const tipList = document.getElementById('tipList');
+
+    tipForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const tipText = tipInput.value.trim();
+      if (tipText !== "") {
+        const li = document.createElement('li');
+        li.textContent = tipText;
+        tipList.appendChild(li);
+        tipInput.value = "";
+      }
+    });
+  </script>
+
+</body>
+</html>
